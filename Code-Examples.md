@@ -6,6 +6,7 @@ This page demonstrates syntax highlighting for code examples.
 ```python
 def hello_world():
     print("Hello, World!")
+console.log("Hello, World!");
 ## Java Example
 ```java
 public class HelloWorld {
